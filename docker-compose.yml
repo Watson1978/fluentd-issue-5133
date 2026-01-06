@@ -1,0 +1,8 @@
+services:
+  fluentd:
+    build:
+      context: ./
+      dockerfile: Dockerfile
+    command: bash -c 'sleep infinity'
+    volumes:
+    - "./:/fluentd/etc"
